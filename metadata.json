@@ -1,0 +1,6 @@
+{
+  "name": "Roadlore",
+  "description": "Location-aware audio companion that narrates the history, architecture, and landscapes passing by while you drive.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
