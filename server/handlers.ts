@@ -312,7 +312,7 @@ export async function handleGeocode(req: ApiRequest, res: ApiResponse): Promise<
     return;
   }
 
-  const mapsKey = process.env.VITE_GOOGLE_MAPS_API_KEY;
+  const mapsKey = process.env.GOOGLE_MAPS_API_KEY;
   if (!mapsKey) {
     res.status(503).json({ error: "Maps API key is not configured on the server." });
     return;
